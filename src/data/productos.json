@@ -1,0 +1,87 @@
+[
+  {
+    "id": "1",
+    "name": "Celular",
+    "category": "electronica",
+    "description": "Un celular nuevo",
+    "price": 500
+    
+  },
+  {
+    "id": "2",
+    "name": "Auriculares",
+    "category": "electronica",
+    "description": "Auriculares inalámbricos con buena calidad de sonido",
+    "price": 120
+  },
+  {
+    "id": "3",
+    "name": "Laptop",
+    "category": "electronica",
+    "description": "Laptop ligera para trabajar y estudiar",
+    "price": 1000
+  },
+  {
+    "id": "4",
+    "name": "Campera",
+    "category": "ropa",
+    "description": "Campera de abrigo",
+    "price": 150
+  },
+  {
+    "id": "5",
+    "name": "Remera",
+    "category": "ropa",
+    "description": "Remera de algodón cómoda",
+    "price": 30
+  },
+  {
+    "id": "6",
+    "name": "Pantalón Jeans",
+    "category": "ropa",
+    "description": "Pantalón clásico de mezclilla",
+    "price": 60
+  },
+  {
+    "id": "7",
+    "name": "Pelota",
+    "category": "juguetes",
+    "description": "Pelota de fútbol",
+    "price": 50
+  },
+  {
+    "id": "8",
+    "name": "Rompecabezas",
+    "category": "juguetes",
+    "description": "Rompecabezas de 500 piezas",
+    "price": 25
+  },
+  {
+    "id": "9",
+    "name": "Muñeca",
+    "category": "juguetes",
+    "description": "Muñeca articulada de colección",
+    "price": 70
+  },
+  {
+    "id": "10",
+    "name": "Reloj inteligente",
+    "category": "electronica",
+    "description": "Reloj con monitoreo de actividad física",
+    "price": 200
+  },
+  {
+    "id": "11",
+    "name": "Bufanda",
+    "category": "ropa",
+    "description": "Bufanda de lana para invierno",
+    "price": 25
+  },
+  {
+    "id": "12",
+    "name": "Drone",
+    "category": "electronica",
+    "description": "Mini drone con cámara HD",
+    "price": 350
+  }
+]
